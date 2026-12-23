@@ -19,6 +19,7 @@ A curated list of browser-based gamepad testers, stick drift and deadzone calibr
 - **[Hardware Tester Gamepad](https://hardwaretester.com/gamepad)** — Classic minimalist W3C Gamepad API viewer showing live axis values, circularity error percentages, and button states.
 - **[DualShock / DualSense Calibration GUI](https://dualshock-tools.github.io/)** — WebHID-based browser calibration tool for permanently adjusting stick center and range on PlayStation DualShock 4 and DualSense controllers.
 - **[Gamepad Viewer](https://gamepadviewer.com/)** — Customizable controller input overlay designed for OBS and livestreaming.
+- **[Sensorial](https://sensorial-web-jet.vercel.app/)** — Free 3D playground for the PS5 DualSense over WebHID (Chrome or Edge, USB-C): buttons, sticks, adaptive triggers, haptics, touchpad and gyro.
 
 ## Stick Drift & Hardware Calibration
 
